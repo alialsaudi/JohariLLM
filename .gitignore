@@ -1,0 +1,7 @@
+RAW/
+all_user_messages.json
+all_titles.txt
+johari_window.txt
+johari_window_*.txt
+*.DS_Store
+__pycache__/
